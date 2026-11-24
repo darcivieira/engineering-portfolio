@@ -1,19 +1,15 @@
 {
   "username": "darcivieira",
-  "updatedAt": "2026-11-23T20:14:14.809Z",
+  "updatedAt": "2026-11-24T19:30:07.207Z",
   "windowDays": 30,
   "contributions": {
-    "from": "2026-10-25T00:00:00.000Z",
-    "to": "2026-11-23T23:59:59.999Z",
-    "updatedAt": "2026-11-23T20:14:14.594Z",
-    "total": 402,
-    "restricted": 390,
-    "activeDays": 19,
+    "from": "2026-10-26T00:00:00.000Z",
+    "to": "2026-11-24T23:59:59.999Z",
+    "updatedAt": "2026-11-24T19:30:07.205Z",
+    "total": 440,
+    "restricted": 428,
+    "activeDays": 20,
     "days": [
-      {
-        "date": "2026-10-25",
-        "count": 0
-      },
       {
         "date": "2026-10-26",
         "count": 4
@@ -128,7 +124,11 @@
       },
       {
         "date": "2026-11-23",
-        "count": 12
+        "count": 25
+      },
+      {
+        "date": "2026-11-24",
+        "count": 25
       }
     ]
   },
