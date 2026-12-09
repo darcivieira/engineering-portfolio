@@ -1,19 +1,15 @@
 {
   "username": "darcivieira",
-  "updatedAt": "2026-12-08T20:27:15.432Z",
+  "updatedAt": "2026-12-09T23:27:51.193Z",
   "windowDays": 30,
   "contributions": {
-    "from": "2026-11-09T00:00:00.000Z",
-    "to": "2026-12-08T23:59:59.999Z",
-    "updatedAt": "2026-12-08T20:27:15.402Z",
-    "total": 643,
-    "restricted": 631,
+    "from": "2026-11-10T00:00:00.000Z",
+    "to": "2026-12-09T23:59:59.999Z",
+    "updatedAt": "2026-12-09T23:27:51.193Z",
+    "total": 670,
+    "restricted": 662,
     "activeDays": 23,
     "days": [
-      {
-        "date": "2026-11-09",
-        "count": 36
-      },
       {
         "date": "2026-11-10",
         "count": 30
@@ -124,11 +120,15 @@
       },
       {
         "date": "2026-12-07",
-        "count": 41
+        "count": 43
       },
       {
         "date": "2026-12-08",
-        "count": 25
+        "count": 38
+      },
+      {
+        "date": "2026-12-09",
+        "count": 48
       }
     ]
   },
@@ -161,24 +161,6 @@
       "url": "https://github.com/darcivieira/engineering-portfolio"
     },
     {
-      "id": "26805727515",
-      "type": "Push",
-      "repo": "darcivieira/crucible",
-      "date": "2026-11-09T18:52:16Z",
-      "action": "",
-      "title": "Push",
-      "url": "https://github.com/darcivieira/crucible"
-    },
-    {
-      "id": "26804497190",
-      "type": "Create",
-      "repo": "darcivieira/crucible",
-      "date": "2026-11-10T11:25:35Z",
-      "action": "",
-      "title": "Create",
-      "url": "https://github.com/darcivieira/crucible"
-    },
-    {
       "id": "19664005507",
       "type": "PullRequest",
       "repo": "darcivieira/crucible",
@@ -192,24 +174,6 @@
       "type": "PullRequest",
       "repo": "darcivieira/crucible",
       "date": "2026-11-10T11:26:09Z",
-      "action": "opened",
-      "title": "PullRequest",
-      "url": "https://github.com/darcivieira/crucible"
-    },
-    {
-      "id": "19582826450",
-      "type": "PullRequest",
-      "repo": "darcivieira/crucible",
-      "date": "2026-11-09T18:52:14Z",
-      "action": "merged",
-      "title": "PullRequest",
-      "url": "https://github.com/darcivieira/crucible"
-    },
-    {
-      "id": "19578053050",
-      "type": "PullRequest",
-      "repo": "darcivieira/crucible",
-      "date": "2026-11-09T17:43:49Z",
       "action": "opened",
       "title": "PullRequest",
       "url": "https://github.com/darcivieira/crucible"
